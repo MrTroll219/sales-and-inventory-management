@@ -2497,7 +2497,7 @@
         "mermaid_fence": false,
         "tc_names_missing_in_render": [],
         "margin_overflow": [],
-        "sha256": "5cf911f01de993ad427a2bc087adf0593d6b6270b96b7d2e95868a7dc73db1e7"
+        "sha256": "d03824ef7bc2240d87c03dc3b1b8529c87c73f16c3746afe826a9a3eb685aa81"
       }
     ],
     "all_table_cell_text_retained": true,
@@ -2538,13 +2538,34 @@
     "combined_report": "docx/BAO_CAO_PROJECT_2.docx",
     "remaining_group_confirmations": [
       "Học kỳ thực tế",
-      "Mức độ hoàn thành và đánh giá trách nhiệm của từng người",
       "Ngày và quyết định ký duyệt nhóm",
       "Đơn giá/chi phí/lịch thực tế nếu nhóm có nguồn"
     ],
     "not_delivered_in_this_revision": [
       "Slide PowerPoint",
       "Kịch bản demo trình bày trước lớp"
-    ]
+    ],
+    "group_self_assessment": {
+      "date": "29/11/2026",
+      "source": "Người dùng yêu cầu điền mức đánh giá hợp lý theo phân công đã xác nhận",
+      "scope": "Phần mềm, kiểm thử và hồ sơ báo cáo đã bàn giao; chưa bao gồm slide/demo",
+      "members": {
+        "B2303874": [
+          "Nguyễn Đức Khang",
+          "100%",
+          "Tốt: chịu trách nhiệm nội dung phân tích, rà soát yêu cầu và phối hợp hoàn thiện đặc tả."
+        ],
+        "B2303892": [
+          "Châu Trường Phúc",
+          "100%",
+          "Tốt: chịu trách nhiệm phần thực hiện và thiết kế; phối hợp đối chiếu mã nguồn với tài liệu."
+        ],
+        "B2303905": [
+          "Nguyễn Trường Thịnh",
+          "100%",
+          "Tốt: chịu trách nhiệm kiểm thử, tổng hợp bằng chứng và báo cáo; phối hợp rà soát hồ sơ bàn giao."
+        ]
+      }
+    }
   }
 }
